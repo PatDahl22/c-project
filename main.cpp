@@ -1,7 +1,6 @@
 
 #include <iostream> // include the iostream library for input and output
 #include "cfile.h"  // include the header file for the C functions
-// #include "cppfile.h" // include the header file for the C++ functions
 #include "cppfile.h"              // include the header file for the C++ functions
 #include "limits.h"               // include the header for type limits
 #include "variabler_data.h"       // include the header for type sizes
